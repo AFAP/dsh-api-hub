@@ -9,7 +9,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![GitHub release](https://img.shields.io/github/v/release/AFAP/dsh-api-hub?display_name=tag)](https://github.com/AFAP/dsh-api-hub/releases)
-[![DSH](https://img.shields.io/badge/DSH-%5E0.2.3--alpha.2-blue)](https://github.com/deepseek-ai/deepseek-harness)
+[![DSH](https://img.shields.io/badge/DSH-%5E0.3.0--alpha.1-blue)](https://github.com/deepseek-ai/deepseek-harness)
 
 ## 1. What it solves
 
@@ -222,7 +222,7 @@ dsh-api-hub/
 A: Restart `dsh web` first, then confirm `dsh-api-hub` is enabled on the Plugins page.
 
 **Q: It reports `incompatible-version`.**  
-A: The plugin requires DSH `^0.2.3-alpha.2`. Upgrade DSH or install a matching plugin version.
+A: From 1.0.1 the plugin requires DSH `^0.3.0-alpha.1`; DSH 0.2.x users should keep the `v1.0.0-dsh-0.2.3-alpha.2` release.
 
 **Q: Where is the data file?**  
 A: By default `$DSH_HOME\storages\dsh-api-hub\api-hub.json`. The path in the top bar is the current file; click it to change.

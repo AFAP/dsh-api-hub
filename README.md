@@ -9,7 +9,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![GitHub release](https://img.shields.io/github/v/release/AFAP/dsh-api-hub?display_name=tag)](https://github.com/AFAP/dsh-api-hub/releases)
-[![DSH](https://img.shields.io/badge/DSH-%5E0.2.3--alpha.2-blue)](https://github.com/deepseek-ai/deepseek-harness)
+[![DSH](https://img.shields.io/badge/DSH-%5E0.3.0--alpha.1-blue)](https://github.com/deepseek-ai/deepseek-harness)
 
 ## 1. 它解决什么问题
 
@@ -230,7 +230,7 @@ dsh-api-hub/
 A：先重启 `dsh web`；再确认 Plugins 里 `dsh-api-hub` 已启用。
 
 **Q：提示 `incompatible-version`？**  
-A：插件要求 DSH `^0.2.3-alpha.2`，升级 DSH 或改用匹配版本的插件。
+A：1.0.1 起插件要求 DSH `^0.3.0-alpha.1`；还在 0.2.x 上用 1.0.0 对应的发布（`v1.0.0-dsh-0.2.3-alpha.2`）。
 
 **Q：数据文件存哪了？**  
 A：默认 `$DSH_HOME\storages\dsh-api-hub\api-hub.json`；顶栏那条路径就是当前文件，点它可换。

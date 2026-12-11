@@ -1,6 +1,6 @@
 {
   "name": "dsh-api-hub",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A Postman-style API console inside DeepSeek Harness: import Postman collections, send requests through a local proxy with no CORS limits, and keep every collection in one local JSON file.",
   "type": "module",
   "main": "lib/index.js",
@@ -21,7 +21,7 @@
     }
   },
   "engines": {
-    "dsh": "^0.2.3-alpha.2"
+    "dsh": "^0.3.0-alpha.1"
   },
   "repository": {
     "type": "git",
